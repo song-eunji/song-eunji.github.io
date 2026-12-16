@@ -1,0 +1,1338 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>송은지 · 포트폴리오</title>
+<meta name="description" content="숙명여자대학교 인공지능공학부 송은지의 포트폴리오. AI·데이터 분석과 웹 서비스 개발 프로젝트 13건, 수상 5건, 자격·수료 7건.">
+<meta name="author" content="송은지">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='2' fill='%2315191a'/%3E%3Ctext x='16' y='23' font-size='18' font-family='sans-serif' font-weight='700' fill='%23ffffff' text-anchor='middle'%3E%EC%86%A1%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="송은지 · 포트폴리오">
+<meta property="og:description" content="숙명여자대학교 인공지능공학부 송은지. AI·데이터 분석과 웹 서비스 개발 프로젝트 13건 · 수상 5건.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
+<style>
+/* ---------- tokens ---------- */
+:root{
+  --bg:#ffffff;
+  --bg-soft:#f5f6f5;
+  --surface:#ffffff;
+  --surface-2:#fafbfa;
+  --ink:#15191a;
+  --ink-2:#3b4245;
+  --muted:#79838a;
+  --line:#e4e7e6;
+  --line-strong:#cdd3d1;
+  --accent:#14655b;
+  --accent-hover:#0f4f47;
+  --accent-soft:#eff5f3;
+  --accent-ink:#0f4f47;
+  --contact-bg:#15191a;
+  --contact-ink:#f3f5f4;
+  --radius:4px;
+  --max:1120px;
+  --font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,Menlo,Consolas,"Liberation Mono",monospace;
+}
+html[data-theme="dark"]{
+  --bg:#0f1212;
+  --bg-soft:#161b1a;
+  --surface:#121716;
+  --surface-2:#141a19;
+  --ink:#e8ebe9;
+  --ink-2:#c2c9c5;
+  --muted:#8b9490;
+  --line:#242b29;
+  --line-strong:#333c39;
+  --accent:#7cc3b2;
+  --accent-hover:#95d3c3;
+  --accent-soft:#16211f;
+  --accent-ink:#a7dcca;
+  --contact-bg:#1a2422;
+  --contact-ink:#eef3f1;
+}
+
+/* ---------- base ---------- */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--font);
+  font-size:16px;
+  line-height:1.7;
+  letter-spacing:-0.011em;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  word-break:keep-all;
+  overflow-wrap:break-word;
+}
+body.modal-open{overflow:hidden}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.25;letter-spacing:-0.02em;font-weight:700}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+img,svg{max-width:100%}
+::selection{background:var(--accent-soft);color:var(--accent-ink)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:var(--bg);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;height:60px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand-mark{
+  width:28px;height:28px;flex:0 0 auto;
+  display:grid;place-items:center;
+  border:1px solid var(--ink);border-radius:3px;
+  color:var(--ink);font-size:12px;font-weight:700;letter-spacing:0;
+}
+.brand-text{display:flex;flex-direction:column;line-height:1.2}
+.brand-text b{font-size:14px;font-weight:700}
+.brand-text span{font-size:9.5px;font-weight:600;letter-spacing:.18em;color:var(--muted);text-transform:uppercase}
+.nav{display:flex;align-items:center;gap:2px}
+.nav a{
+  font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--muted);padding:7px 10px;border-radius:3px;
+  transition:color .15s;
+}
+.nav a:hover{color:var(--ink)}
+.header-actions{display:flex;align-items:center;gap:8px}
+.theme-toggle{
+  width:32px;height:32px;border-radius:3px;border:1px solid var(--line-strong);
+  background:transparent;color:var(--ink-2);display:grid;place-items:center;
+  cursor:pointer;transition:border-color .15s,color .15s;
+}
+.theme-toggle:hover{border-color:var(--ink);color:var(--ink)}
+.theme-toggle svg{width:16px;height:16px}
+html[data-theme="light"] .icon-moon{display:none}
+html[data-theme="dark"] .icon-sun{display:none}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:13px;font-weight:600;padding:10px 16px;border-radius:var(--radius);
+  border:1px solid transparent;
+  transition:background .15s,border-color .15s,color .15s;
+  cursor:pointer;
+}
+.btn svg{width:14px;height:14px}
+.btn-primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-hover);border-color:var(--accent-hover)}
+html[data-theme="dark"] .btn-primary{color:#0b1513}
+.btn-ghost{background:transparent;border-color:var(--line-strong);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--ink);color:var(--ink)}
+
+/* ---------- hero ---------- */
+.hero{padding-top:92px}
+.hero-inner{padding-bottom:56px;border-bottom:1px solid var(--line)}
+.hero h1{
+  font-size:clamp(40px,7.6vw,68px);font-weight:700;
+  letter-spacing:-0.04em;line-height:1.02;
+}
+.hero h1 .latin{
+  display:block;margin-top:22px;
+  font-size:11.5px;font-weight:600;letter-spacing:.2em;line-height:1.6;
+  text-transform:uppercase;color:var(--muted);
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
+
+/* ---------- sections ---------- */
+.section{padding-top:72px}
+.section-head{
+  display:flex;align-items:baseline;justify-content:space-between;gap:20px;flex-wrap:wrap;
+  padding-bottom:14px;border-bottom:1px solid var(--line-strong);margin-bottom:28px;
+}
+.section-title{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.section-title h2{
+  font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);
+}
+
+/* ---------- filters ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 24px}
+.filter{
+  font-family:inherit;font-size:12px;font-weight:600;letter-spacing:.01em;
+  padding:7px 12px;border-radius:var(--radius);cursor:pointer;
+  border:1px solid var(--line-strong);background:transparent;color:var(--ink-2);
+  transition:border-color .15s,color .15s,background .15s;
+  display:inline-flex;align-items:center;gap:6px;
+}
+.filter .n{font-size:10.5px;font-weight:600;color:var(--muted);font-family:var(--mono)}
+.filter:hover{border-color:var(--ink);color:var(--ink)}
+.filter[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.filter[aria-pressed="true"] .n{color:inherit;opacity:.6}
+
+/* ---------- project grid ---------- */
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{
+  position:relative;display:flex;flex-direction:column;
+  text-align:left;font:inherit;color:inherit;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px 20px 16px;cursor:pointer;
+  transition:border-color .15s;
+}
+.card:hover{border-color:var(--ink-2)}
+.card:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.card-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.card-no{font-family:var(--mono);font-size:11px;font-weight:600;color:var(--muted);letter-spacing:.06em}
+.badge{
+  display:inline-flex;align-items:center;gap:5px;
+  font-size:10.5px;font-weight:600;letter-spacing:.03em;
+  color:var(--ink-2);background:var(--bg-soft);
+  border:1px solid var(--line-strong);
+  padding:2px 7px;border-radius:3px;white-space:nowrap;
+}
+.badge svg{width:10px;height:10px}
+.card h3{font-size:16.5px;font-weight:700;letter-spacing:-0.02em;margin-bottom:8px}
+.card-sub{font-size:13px;line-height:1.65;color:var(--muted);flex:1}
+.card-stats{
+  display:flex;gap:0;margin:16px 0 0;padding-top:14px;border-top:1px solid var(--line);
+}
+.stat{flex:1;min-width:0;padding-right:10px}
+.stat:last-child{padding-right:0}
+.stat b{display:block;font-size:14.5px;font-weight:700;letter-spacing:-0.02em;color:var(--ink);line-height:1.3}
+.stat span{display:block;font-size:10.5px;font-weight:500;color:var(--muted);margin-top:2px;letter-spacing:-.005em}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:14px}
+.tag{
+  font-family:var(--mono);font-size:10px;font-weight:500;
+  color:var(--ink-2);background:var(--bg-soft);
+  padding:2px 6px;border-radius:3px;border:1px solid var(--line);
+  white-space:nowrap;
+}
+.card-more{
+  display:flex;align-items:center;gap:5px;margin-top:14px;
+  font-size:11.5px;font-weight:600;color:var(--accent);letter-spacing:-0.005em;
+}
+.card-more svg{width:12px;height:12px}
+.card.is-hidden{display:none}
+.empty{
+  display:none;padding:56px 0;text-align:center;color:var(--muted);font-size:13px;
+}
+
+/* ---------- awards / credentials ---------- */
+.split{display:grid;grid-template-columns:1.08fr .92fr;gap:20px;align-items:start}
+.panel{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 24px 18px;
+}
+.panel-head{
+  display:flex;align-items:baseline;justify-content:space-between;gap:12px;
+  padding-bottom:12px;border-bottom:1px solid var(--line-strong);
+}
+.panel-head h3{font-size:13px;font-weight:700;letter-spacing:-0.01em}
+.panel-head span{font-size:10.5px;font-weight:600;color:var(--muted);font-family:var(--mono);letter-spacing:.02em}
+.award-list{display:flex;flex-direction:column}
+.award{
+  display:grid;grid-template-columns:72px 1fr;gap:14px;
+  padding:14px 0;border-top:1px solid var(--line);
+}
+.award:first-child{border-top:0}
+.award-date{
+  font-family:var(--mono);font-size:10.5px;font-weight:600;color:var(--muted);
+  letter-spacing:-0.02em;padding-top:3px;white-space:nowrap;
+}
+.award-body b{display:block;font-size:13.8px;font-weight:700;letter-spacing:-0.015em;line-height:1.45}
+.award-body em{
+  font-style:normal;font-size:10.5px;font-weight:700;color:var(--ink-2);
+  background:var(--bg-soft);border:1px solid var(--line-strong);
+  padding:1px 6px;border-radius:3px;margin-right:7px;
+}
+.award-body p{font-size:12px;color:var(--muted);margin-top:4px;line-height:1.6}
+
+.cred-list{display:flex;flex-direction:column}
+.cred{
+  display:grid;grid-template-columns:72px 1fr;gap:14px;
+  padding:14px 0;border-top:1px solid var(--line);
+}
+.cred:first-child{border-top:0}
+.cred-date{
+  font-family:var(--mono);font-size:10.5px;font-weight:600;color:var(--muted);
+  letter-spacing:-0.02em;padding-top:3px;white-space:nowrap;
+}
+.cred-body b{display:block;font-size:13.8px;font-weight:700;letter-spacing:-0.015em;line-height:1.45}
+.cred-body span{display:block;font-size:12px;color:var(--muted);margin-top:4px;line-height:1.6}
+
+/* ---------- stack ---------- */
+.stack-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stack-col{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px;
+}
+.stack-col h3{
+  font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--muted);margin-bottom:12px;
+}
+.stack-items{display:flex;flex-wrap:wrap;gap:5px}
+.skill{
+  font-size:12px;font-weight:500;letter-spacing:-0.005em;
+  padding:4px 8px;border-radius:3px;
+  background:var(--bg-soft);border:1px solid var(--line);color:var(--ink-2);
+}
+
+/* ---------- contact ---------- */
+.contact{
+  margin-top:0;
+  background:var(--contact-bg);
+  color:var(--contact-ink);
+  border-radius:var(--radius);
+  padding:32px;
+}
+.contact-actions{display:flex;flex-wrap:wrap;gap:10px}
+.contact .btn-primary{background:var(--contact-ink);border-color:var(--contact-ink);color:var(--contact-bg)}
+.contact .btn-primary:hover{background:#ffffff;border-color:#ffffff;color:#15191a}
+.contact .btn-ghost{background:transparent;border-color:rgba(255,255,255,.3);color:var(--contact-ink)}
+.contact .btn-ghost:hover{background:transparent;border-color:var(--contact-ink);color:var(--contact-ink)}
+
+.footer{
+  padding:26px 0 46px;margin-top:32px;border-top:1px solid var(--line);
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;
+  font-size:11px;color:var(--muted);
+}
+.footer .mono{font-family:var(--mono);letter-spacing:.04em}
+
+/* ---------- modal ---------- */
+.modal{
+  position:fixed;inset:0;z-index:100;display:block;
+  padding:24px;overflow-y:auto;
+}
+.modal[hidden]{display:none}
+.modal-backdrop{position:fixed;inset:0;background:rgba(10,14,13,.55)}
+.modal-shell{
+  position:relative;max-width:720px;margin:min(7vh,56px) auto;
+  background:var(--surface);border:1px solid var(--line-strong);border-radius:6px;
+  overflow:hidden;
+}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.modal-shell{animation:fade .16s ease}
+.modal-head{
+  padding:26px 28px 20px;border-bottom:1px solid var(--line);
+  background:var(--surface-2);
+  position:relative;
+}
+.modal-close{
+  position:absolute;top:15px;right:15px;width:32px;height:32px;border-radius:3px;
+  border:1px solid var(--line-strong);background:transparent;color:var(--ink-2);
+  display:grid;place-items:center;cursor:pointer;transition:border-color .15s,color .15s;
+}
+.modal-close:hover{border-color:var(--ink);color:var(--ink)}
+.modal-close svg{width:14px;height:14px}
+.modal-kicker{
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+  font-size:10.5px;font-weight:600;color:var(--muted);font-family:var(--mono);
+  letter-spacing:.02em;margin-bottom:10px;padding-right:44px;
+}
+.modal-kicker .sep{opacity:.4}
+.modal-head h3{font-size:clamp(19px,2.4vw,23px);font-weight:700;letter-spacing:-0.03em;padding-right:44px}
+.modal-sub{margin-top:8px;font-size:12.5px;color:var(--muted);line-height:1.6;padding-right:16px}
+.modal-body{padding:22px 28px 4px}
+.modal-stat-row{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:1px;
+  background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-bottom:22px;
+}
+.modal-stat{background:var(--surface);padding:12px 14px}
+.modal-stat b{display:block;font-size:15.5px;font-weight:700;letter-spacing:-0.03em;line-height:1.25}
+.modal-stat span{display:block;font-size:10.5px;font-weight:500;color:var(--muted);margin-top:3px}
+.detail-block{margin-bottom:18px}
+.detail-block h4{
+  font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:6px;
+}
+.detail-block p{font-size:13.5px;line-height:1.75;color:var(--ink-2)}
+.detail-block p + p{margin-top:8px}
+.detail-block strong{color:var(--ink);font-weight:700}
+.modal-links{
+  display:flex;flex-wrap:wrap;gap:8px;padding:18px 28px 24px;border-top:1px solid var(--line);margin-top:8px;
+}
+.link-btn{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:12px;font-weight:600;padding:7px 12px;border-radius:3px;
+  border:1px solid var(--line-strong);background:transparent;color:var(--ink);
+  transition:border-color .15s,color .15s,background .15s;
+}
+.link-btn:hover{border-color:var(--ink);color:var(--ink);background:var(--bg-soft)}
+.link-btn svg{width:12px;height:12px;opacity:.7}
+.link-btn.disabled{opacity:.55;cursor:default;pointer-events:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1000px){
+  .projects{grid-template-columns:repeat(2,1fr)}
+  .stack-grid{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:860px){
+  .nav{display:none}
+}
+@media (max-width:720px){
+  .wrap{padding:0 18px}
+  .hero{padding-top:56px}
+  .hero-inner{padding-bottom:40px}
+  .hero h1{letter-spacing:-0.045em}
+  .hero h1 .latin{margin-top:16px;font-size:10.5px;letter-spacing:.16em}
+  .hero-actions{margin-top:30px}
+  .section{padding-top:56px}
+  .projects{grid-template-columns:1fr;gap:14px}
+  .stack-grid{grid-template-columns:1fr}
+  .contact{padding:26px 20px}
+  .modal{padding:0}
+  .modal-shell{margin:0;border-radius:0;min-height:100%;border:0}
+  .modal-head,.modal-body{padding-left:20px;padding-right:20px}
+  .modal-links{padding:16px 20px 22px}
+  .award{grid-template-columns:1fr;gap:3px;padding:13px 0}
+  .award-date{padding-top:0}
+  .cred{grid-template-columns:1fr;gap:3px;padding:13px 0}
+  .cred-date{padding-top:0}
+  .footer{padding:24px 0 40px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms !important;transition-duration:.001ms !important}
+}
+
+/* ---------- print ---------- */
+@media print{
+  :root{--bg:#fff;--surface:#fff;--surface-2:#fff;--ink:#000;--ink-2:#222;--muted:#555;--line:#d0d0d0;--line-strong:#bbb;--contact-bg:#fff;--contact-ink:#000}
+  body{font-size:11pt;background:#fff}
+  .site-header,.filters,.hero-actions,.card-more,.theme-toggle,.modal,.footer{display:none !important}
+  .contact{border:1px solid #ccc}
+  .contact .btn{border:1px solid #b0b0b0;background:#fff !important;color:#000 !important}
+  .hero{padding:0 0 10px}
+  .hero h1{font-size:28pt}
+  .section{padding:22px 0 0;page-break-inside:avoid}
+  .card{page-break-inside:avoid;break-inside:avoid;cursor:default}
+  .card.is-hidden{display:flex !important}
+  .projects{grid-template-columns:1fr 1fr;gap:10px}
+  .contact{page-break-inside:avoid;break-inside:avoid;padding:26px}
+  a{text-decoration:none;color:#000}
+}
+
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="송은지 포트폴리오 홈">
+      <span class="brand-mark" aria-hidden="true">송</span>
+      <span class="brand-text">
+        <b>송은지</b>
+        <span>Portfolio</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="주요 섹션">
+      <a href="#projects">Project</a>
+      <a href="#awards">Awards</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" id="themeToggle" aria-label="다크 모드로 전환" aria-pressed="false">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.4A8.6 8.6 0 1 1 9.6 3.5a6.9 6.9 0 0 0 10.9 10.9Z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero wrap">
+    <div class="hero-inner">
+      <h1>
+        송은지
+        <span class="latin">EUNJI SONG · 숙명여자대학교 인공지능공학부</span>
+      </h1>
+      <div class="hero-actions">
+        <a class="btn btn-ghost" href="https://github.com/song-eunji" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.8a10.2 10.2 0 0 0-3.2 19.9c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-4.9 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.8-2.4 4.6-4.6 4.9.4.3.7 1 .7 2v3c0 .3.2.6.7.5A10.2 10.2 0 0 0 12 1.8Z"/></svg>
+          GitHub
+        </a>
+        <a class="btn btn-primary" href="mailto:thd@sookmyung.ac.kr">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg>
+          Email
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section class="section wrap" id="projects">
+    <div class="section-head">
+      <div class="section-title">
+        <h2>Project</h2>
+      </div>
+    </div>
+
+    <div class="filters" role="group" aria-label="프로젝트 필터">
+      <button class="filter" type="button" data-filter="all" aria-pressed="true">전체 <span class="n">13</span></button>
+      <button class="filter" type="button" data-filter="award" aria-pressed="false">수상작 <span class="n">5</span></button>
+      <button class="filter" type="button" data-filter="ai" aria-pressed="false">AI · 데이터 분석 <span class="n">10</span></button>
+      <button class="filter" type="button" data-filter="web" aria-pressed="false">웹 · 서비스 개발 <span class="n">8</span></button>
+    </div>
+
+    <div class="projects" id="projectGrid">
+      <!-- 01 -->
+      <article class="card" data-cats="award ai web" tabindex="0" role="button" aria-haspopup="dialog" data-title="R&amp;D 연구실적 기반 랭킹 AI Agent 개발">
+        <div class="card-top">
+          <span class="card-no">01</span>
+          <span class="badge">우수상 · 2026.12</span>
+        </div>
+        <h3>R&amp;D 연구실적 기반 랭킹 AI Agent 개발</h3>
+        <p class="card-sub">㈜아웃스탠더스 산학협력 · 학과·연구실 홈페이지를 수집해 분야별 연구실 랭킹을 만드는 데이터 파이프라인</p>
+        <div class="card-stats">
+          <div class="stat"><b>17개</b><span>담당 학과·전공</span></div>
+          <div class="stat"><b>11→477편</b><span>논문 수집</span></div>
+          <div class="stat"><b>9→94.5%</b><span>인용수 채움률</span></div>
+        </div>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Playwright</span><span class="tag">Selenium</span><span class="tag">Crossref API</span></div>
+        <div class="card-more">자세히 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6.5 18.5 12 13 17.5"/></svg></div>
+        <div class="detail" hidden>
+          <div class="kicker-data">2026.03 – 2026.07 · 산학협력 참여연구원 · 팀 6인</div>
+          <div class="sub">㈜아웃스탠더스 · 2026-1학기 SW산학협력프로젝트</div>
+          <div class="stats-data">
+            <div><b>17개</b><span>학과·전공 크롤러 개선</span></div>
+            <div><b>11→477편</b><span>가스센서 연구실 논문</span></div>
+            <div><b>9.7→94.5%</b><span>건설환경공학과 인용수 채움률</span></div>
+          </div>
+          <div class="blocks">
+            <h4>문제</h4>
+            <p>학과·연구실마다 홈페이지 구조가 다르고 동적 페이지·페이지네이션이 섞여 있어, 자동 수집으로는 <strong>논문과 인용 정보가 일부만</strong> 모였습니다.</p>
+            <h4>역할 · 구현</h4>
+            <p>산학협력 프로젝트 참여연구원으로 17개 학과·전공을 순차 담당하며, 크롤러를 <strong>Playwright 기반 대기 처리와 하위 페이지 순회</strong> 로직으로 보완했습니다. 406·403 차단과 Pydantic 검증 오류, 50편 캐시 제한 버그는 실제 홈페이지와 수집 결과를 대조해 원인을 추적했습니다.</p>
+            <p>인용수 누락은 <strong>Crossref·SerpAPI 후처리 스크립트</strong>로 보완해, 기존 크롤러가 통하지 않는 학과에는 전용 수집기를 새로 작성했습니다.</p>
+            <h4>성과</h4>
+            <p>가스센서 연구실 논문 수집이 <strong>11편 → 477편</strong>, 유기나노 연구실은 313편 → 495편으로 늘었고, 인용수 채움률은 건설환경공학과 9.7% → 94.5%, 신소재공학부 8.7% → 85.4%까지 올라갔습니다. 2026 산학협력프로젝트 성과발표회에서 <strong>우수상</strong>(팀 단위)을 받았습니다.</p>
+          </div>
+          <div class="links-data"><span class="link-btn disabled">기업 과제 · 자료 비공개</span></div>
+        </div>
+      </article>
+
+      <!-- 02 -->
+      <article class="card" data-cats="award ai" tabindex="0" role="button" aria-haspopup="dialog" data-title="진해 벚꽃 개화 예측">
+        <div class="card-top">
+          <span class="card-no">02</span>
+          <span class="badge">우수상 · 2026.11</span>
+        </div>
+        <h3>진해 벚꽃 개화 예측</h3>
+        <p class="card-sub">창원특례시 AI·데이터 활용 공모전 · 적산온도 모델로 개화·만발일을 예측하고 군항제 일정과의 어긋남을 정량화</p>
+        <div class="card-stats">
+          <div class="stat"><b>27개년</b><span>기상청 ASOS</span></div>
+          <div class="stat"><b>1.59일</b><span>개화 예측 평균오차</span></div>
+          <div class="stat"><b>33개</b><span>전국 관측소 비교</span></div>
+        </div>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Degree-Day</span><span class="tag">LOOCV</span><span class="tag">GitHub Pages</span></div>
+        <div class="card-more">자세히 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6.5 18.5 12 13 17.5"/></svg></div>
+        <div class="detail" hidden>
+          <div class="kicker-data">2026.09 – 2026.11 · 개인 (팀 '눈송이')</div>
+          <div class="sub">2026년 창원시 AI·데이터 활용 공모전 · 우수상(창원시장상)</div>
+          <div class="stats-data">
+            <div><b>1.59일</b><span>개화 평균오차 (3일 내 81%)</span></div>
+            <div><b>2.20일</b><span>만발 평균오차 (3일 내 80%)</span></div>
+            <div><b>r=0.780</b><span>위도–개화시기 상관</span></div>
+          </div>
+          <div class="blocks">
+            <h4>문제</h4>
+            <p>매년 개화 시기가 흔들려 <strong>진해군항제 개최 시기</strong>를 정하기 어렵습니다. 기존 예측은 해마다 다른 온도 흐름을 반영하지 못했습니다.</p>
+            <h4>역할 · 구현</h4>
+            <p>개인 프로젝트로 <strong>도일적산(degree-day) 모델</strong>을 설계했습니다. 임계 327도·일 기준으로 2월 중순부터 일평균기온의 기저온도 초과분을 누적해 개화·만발일을 계산하고, 2000~2026년 27개년 기상청 ASOS 데이터로 <strong>단년 제외 교차검증(LOOCV)</strong> 을 돌렸습니다.</p>
+            <p>실측 기온을 입력하거나 CSV로 올리면 예측이 갱신되는 <strong>대화형 웹 데모</strong>를 만들어 GitHub Pages에 배포했습니다.</p>
+            <h4>성과</h4>
+            <p>개화 평균오차 <strong>1.59일</strong>, 만발 2.20일로, 5종 앙상블·스태킹(1.93~2.30일)보다 단순 모델이 더 정확했습니다. 전국 33개 관측소 비교로 창원(진해)이 <strong>전국 4번째로 이른 개화지</strong>임을 확인했고(위도 상관 r=0.780), 축제 기간과 실제 개화의 괴리를 연도별로 제시했습니다. <strong>2026년 창원시 AI·데이터 활용 공모전 우수상(창원시장상)</strong> 을 수상했습니다.</p>
+          </div>
+          <div class="links-data">
+            <a class="link-btn" href="https://github.com/song-eunji/jinhae-bloom-forecast" target="_blank" rel="noopener">GitHub</a>
+            <a class="link-btn" href="https://song-eunji.github.io/jinhae-bloom-forecast/" target="_blank" rel="noopener">데모 보기</a>
+            <a class="link-btn" href="https://github.com/song-eunji/jinhae-bloom-forecast/blob/master/docs/presentation.pdf" target="_blank" rel="noopener">발표자료 PDF</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 03 -->
+      <article class="card" data-cats="award ai" tabindex="0" role="button" aria-haspopup="dialog" data-title="전기차 충전 인프라 갭 분석">
+        <div class="card-top">
+          <span class="card-no">03</span>
+          <span class="badge">대상 · 2026.08</span>
+        </div>
+        <h3>전기차 충전 인프라 갭 분석</h3>
+        <p class="card-sub">빅데이터 융합 썸머스쿨 · 전국 시군구의 충전 공급 격차를 4개 축으로 진단하고 결핍지역을 예측</p>
+        <div class="card-stats">
+          <div class="stat"><b>0.888</b><span>결핍 예측 AUROC</span></div>
+          <div class="stat"><b>250개</b><span>시군구 분석</span></div>
+          <div class="stat"><b>9곳</b><span>결핍지역 도출</span></div>
+        </div>
+        <div class="tags"><span class="tag">Snowflake</span><span class="tag">Snowpark</span><span class="tag">XGBoost</span><span class="tag">SHAP</span></div>
+        <div class="card-more">자세히 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6.5 18.5 12 13 17.5"/></svg></div>
+        <div class="detail" hidden>
+          <div class="kicker-data">2026.08 · 팀 4인 (Team EVen)</div>
+          <div class="sub">첨단분야 빅데이터 컨소시엄 2026 빅데이터 융합 썸머스쿨 · 대상</div>
+          <div class="stats-data">
+            <div><b>0.888</b><span>Weighted Soft Voting AUROC</span></div>
+            <div><b>525,894행</b><span>충전소 표준데이터</span></div>
+            <div><b>R²=0.672</b><span>log-log 회귀</span></div>
+          </div>
+          <div class="blocks">
+            <h4>문제</h4>
+            <p>충전기는 47만 대를 넘었지만 "개수"가 아니라 <strong>어디에, 어떤 상태로</strong> 있는지가 문제입니다. "충전 인프라 분포는 지역 규모로 결정된다"는 가설을 세우고 검증했습니다.</p>
+            <h4>역할 · 구현</h4>
+            <p>데이터 분석을 담당해 <strong>log-log 회귀</strong>로 등록대수 대비 기대 충전기 수를 구하고 괴리율을 계산했습니다. 이어 19개 모델을 비교해 <strong>Weighted Soft Voting(LR+XGB+LGBM)</strong> 으로 결핍지역을 분류하고, SHAP으로 결핍 예측에 영향을 준 변수를 해석했습니다.</p>
+            <p>가동률·혼잡도·3중고를 포함한 <strong>4개 축 지표</strong>를 설계하고, Streamlit in Snowflake 대시보드로 결과를 배포했습니다.</p>
+            <h4>성과</h4>
+            <p>AUROC <strong>0.888</strong>로 결핍지역을 예측했습니다. 괴리율 하위 20개 지역의 규모 구성이 대규모 9·소규모 7·중규모 4로 나타나 <strong>"규모가 분포를 결정한다"는 가설을 기각</strong>했습니다. 급속/완속을 나눠 보니 부산 4개 구는 둘 다 부족, 제주는 급속 과잉·완속 부족으로 처방이 달라야 함을 보였고, 최종 <strong>결핍지역 9곳</strong>을 도출해 <strong>대상</strong>을 수상했습니다.</p>
+          </div>
+          <div class="links-data">
+            <a class="link-btn" href="https://github.com/song-eunji/ev-charging-gap-analysis" target="_blank" rel="noopener">GitHub</a>
+            <a class="link-btn" href="https://github.com/song-eunji/ev-charging-gap-analysis/blob/main/docs/EVen_presentation.pdf" target="_blank" rel="noopener">발표자료 PDF</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 04 -->
+      <article class="card" data-cats="award web ai" tabindex="0" role="button" aria-haspopup="dialog" data-title="AI 야구해설위원">
+        <div class="card-top">
+          <span class="card-no">04</span>
+          <span class="badge">MVP READY상 · 2026.02</span>
+        </div>
+        <h3>AI 야구해설위원</h3>
+        <p class="card-sub">원티드랩 프롬프톤 · KBO 입문자를 위한 상황 인지형 1:1 맞춤 해설 서비스</p>
+        <div class="card-stats">
+          <div class="stat"><b>9개</b><span>목적별 전용 API</span></div>
+          <div class="stat"><b>10초</b><span>단위 시나리오 갱신</span></div>
+          <div class="stat"><b>Fallback</b><span>LLM 환각 방지</span></div>
+        </div>
+        <div class="tags"><span class="tag">FastAPI</span><span class="tag">Prompt Engineering</span><span class="tag">Vanilla JS</span><span class="tag">Vercel</span></div>
+        <div class="card-more">자세히 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6.5 18.5 12 13 17.5"/></svg></div>
+        <div class="detail" hidden>
+          <div class="kicker-data">2026.01 – 2026.02 · 팀 4인 (숙명 빅데이터 9조 '다 아라쓰')</div>
+          <div class="sub">2026 Big Data Promptthon · 원티드랩 프롬프톤 · MVP READY상</div>
+          <div class="stats-data">
+            <div><b>9개</b><span>목적별 전용 API</span></div>
+            <div><b>10초</b><span>실시간 시나리오 갱신</span></div>
+            <div><b>1등팀</b><span>MVP READY상 (총 1팀)</span></div>
+          </div>
+          <div class="blocks">
+            <h4>문제</h4>
+            <p>야구 입문자는 규칙과 상황을 몰라 경기 흐름에서 이탈합니다. 중계를 봐도 <strong>"지금 왜 이 선수가 나오는지"</strong> 를 알려 주는 해설이 없었습니다.</p>
+            <h4>역할 · 구현</h4>
+            <p>데이터 전처리와 웹 서비스 구현을 담당했습니다. <strong>KBO 규정집을 구조화</strong> 해 중계 용어 매핑 API를 만들고, 선수별 응원가 DB를 구축했습니다. 비시즌에도 시연이 가능하도록 과거 경기 데이터로 <strong>가상 실시간 환경</strong>을 구성했습니다.</p>
+            <h4>성과</h4>
+            <p>상황 인식 API를 9개로 세분화하고 <strong>Fallback LLM 구조</strong>를 넣어 LLM 환각을 구조적으로 차단했습니다. Vercel·Railway 배포까지 마쳐 <strong>실제로 작동하는 결과물</strong>로 평가받아 <strong>MVP READY상</strong>을 수상했습니다.</p>
+          </div>
+          <div class="links-data">
+            <a class="link-btn" href="https://github.com/song-eunji/ai-baseball-commentator" target="_blank" rel="noopener">GitHub</a>
+            <a class="link-btn" href="https://github.com/song-eunji/ai-baseball-commentator/blob/main/docs/presentation.pdf" target="_blank" rel="noopener">발표자료 PDF</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 05 -->
+      <article class="card" data-cats="award ai" tabindex="0" role="button" aria-haspopup="dialog" data-title="비교과 프로그램 개별 추천 대시보드">
+        <div class="card-top">
+          <span class="card-no">05</span>
+          <span class="badge">우수상 · 2025.11</span>
+        </div>
+        <h3>비교과 프로그램 개별 추천 대시보드</h3>
+        <p class="card-sub">SM-Data 활용 데이터 분석 공모전 · 교내 비교과 데이터로 학생 맞춤 프로그램을 추천하는 Tableau 대시보드</p>
+        <div class="card-stats">
+          <div class="stat"><b>939→530</b><span>전처리 후 분석 행</span></div>
+          <div class="stat"><b>4종</b><span>추천 로직 설계</span></div>
+          <div class="stat"><b>Tableau</b><span>인터랙티브 대시보드</span></div>
+        </div>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">TF-IDF</span><span class="tag">Tableau</span></div>
+        <div class="card-more">자세히 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6.5 18.5 12 13 17.5"/></svg></div>
+        <div class="detail" hidden>
+          <div class="kicker-data">2025.11 · 팀 2인 (TEAM 송송)</div>
+          <div class="sub">제4회 SM-Data를 활용한 데이터 분석 공모전 · 우수상</div>
+          <div class="stats-data">
+            <div><b>939→530</b><span>전처리 후 분석 대상</span></div>
+            <div><b>4종</b><span>추천 로직</span></div>
+            <div><b>우수상</b><span>숙명여대 교내 공모전</span></div>
+          </div>
+          <div class="blocks">
+            <h4>문제</h4>
+            <p>비교과 프로그램이 넘치는데, 학생 개개인에게 <strong>무엇이 맞는지</strong> 알려 주는 기준이 없었습니다.</p>
+            <h4>역할 · 구현</h4>
+            <p>로그 변환·이상치 캡핑·StandardScaler로 939행을 530행으로 정제한 뒤, <strong>약점 보완 / 강점 강화 / 전공·학년 인기 / 이수내역 유사도(TF-IDF + 코사인 유사도)</strong> 4종 추천 로직을 설계했습니다.</p>
+            <h4>성과</h4>
+            <p>학생 프로필을 고르면 역량 비교 차트 → BEST 추천 카드 → 상세 패널로 이어지는 <strong>인터랙티브 Tableau 대시보드</strong>를 완성해 <strong>우수상</strong>을 수상했습니다.</p>
+          </div>
+          <div class="links-data">
+            <a class="link-btn" href="https://github.com/song-eunji/sm-data-extracurricular-recommender" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 06 -->
+      <article class="card" data-cats="web" tabindex="0" role="button" aria-haspopup="dialog" data-title="SOOKMATE (숙메이트)">
+        <div class="card-top">
+          <span class="card-no">06</span>
+          <span class="badge">SWAITHON 본선 · 2026.11</span>
+        </div>
+        <h3>SOOKMATE · 숙메이트</h3>
+        <p class="card-sub">AI가 이유와 함께 상대를 추천하고 만남 준비까지 잇는 국내·유학생 교류 서비스</p>
+        <div class="card-stats">
+          <div class="stat"><b>5개</b><span>언어 지원</span></div>
+          <div class="stat"><b>OR-Tools</b><span>전체 최적 배정</span></div>
+          <div class="stat"><b>End-to-End</b><span>추천→약속→노트</span></div>
+        </div>
+        <div class="tags"><span class="tag">Python</span><span class="tag">FastHTML</span><span class="tag">WebSocket</span><span class="tag">Render</span></div>
+        <div class="card-more">자세히 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6.5 18.5 12 13 17.5"/></svg></div>
+        <div class="detail" hidden>
+          <div class="kicker-data">2026.11 · 팀장 (5인)</div>
+          <div class="sub">2026 SWAITHON (숙명여대 SW중심대학사업 해커톤) · 본선 진출 · 실제 배포 운영</div>
+          <div class="stats-data">
+            <div><b>5개</b><span>언어 (한·영·일·중·베트남)</span></div>
+            <div><b>OR-Tools</b><span>전체 최적 배정</span></div>
+            <div><b>End-to-End</b><span>추천→약속→노트</span></div>
+          </div>
+          <div class="blocks">
+            <h4>문제</h4>
+            <p>유학생과 국내 학생이 만날 계기가 없고, 정기 프로그램은 부담스럽습니다. 프로필을 넣어도 <strong>왜 이 사람인지</strong> 설명해 주지 않으면 첫 만남이 어렵습니다.</p>
+            <h4>역할 · 구현</h4>
+            <p>5인 팀의 <strong>팀장</strong>으로 서비스 기본 구조를 설계하고, 숙명 메일 인증 코드 로그인과 화면 흐름·UI 통합, Render 배포를 맡았습니다. 기획·백엔드·프론트의 구현 속도가 달라 초기에 <strong>공통 데이터 구조와 화면 흐름을 먼저 합의</strong>하고 매일 진행을 공유해 통합 지연을 막았습니다.</p>
+            <h4>성과</h4>
+            <p>프로필 입력 → AI 추천·양측 수락 → 1:1 대화방·만남 약속 → 만나기 전 브리핑 → 교류 노트까지 이어지는 흐름을 완성했고, <strong>2026 SWAITHON 본선</strong>에 진출했습니다. 추천 이유는 실제로 겹친 항목만으로 만들고, 외부 AI에는 이름·연락처 없이 필요한 텍스트만 보내는 원칙을 지켰습니다.</p>
+          </div>
+          <div class="links-data">
+            <a class="link-btn" href="https://github.com/song-eunji/SOOKMATE" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 07 -->
+      <article class="card" data-cats="web ai" tabindex="0" role="button" aria-haspopup="dialog" data-title="품 (POOM)">
+        <div class="card-top">
+          <span class="card-no">07</span>
+          <span class="badge">HCI 캡스톤 · 2026.06</span>
+        </div>
+        <h3>품 (POOM)</h3>
+        <p class="card-sub">음성 감정 인식 AI가 진동·온열로 반응하는 펫로스 케어 햅틱 메모리얼 오브제</p>
+        <div class="card-stats">
+          <div class="stat"><b>0.8694</b><span>감정 분류 WA</span></div>
+          <div class="stat"><b>43,991</b><span>학습 발화 데이터</span></div>
+          <div class="stat"><b>5클래스</b><span>Kübler-Ross 감정</span></div>
+        </div>
+        <div class="tags"><span class="tag">React</span><span class="tag">Flask</span><span class="tag">Whisper</span><span class="tag">Arduino</span></div>
+        <div class="card-more">자세히 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6.5 18.5 12 13 17.5"/></svg></div>
+        <div class="detail" hidden>
+          <div class="kicker-data">2026.04 – 2026.06 · 팀 3인 · 웹 프론트 · 백엔드</div>
+          <div class="sub">HCI개론 캡스톤디자인</div>
+          <div class="stats-data">
+            <div><b>0.8694</b><span>가중 정확도 (레퍼런스 0.8480 초과)</span></div>
+            <div><b>43,991</b><span>학습용 발화</span></div>
+            <div><b>E2E</b><span>음성→감정→햅틱</span></div>
+          </div>
+          <div class="blocks">
+            <h4>문제</h4>
+            <p>국내 반려동물 양육 인구 약 1,500만 명 중 상당수가 펫로스로 인한 상실감을 겪지만, 기존 기술적 지원은 대부분 <strong>텍스트 챗봇</strong> 에 머물러 있었습니다.</p>
+            <h4>역할 · 구현</h4>
+            <p>3인 팀에서 웹/프론트엔드/백엔드를 전담했습니다. React UI와 Flask 서버를 만들고, <strong>MediaRecorder → Whisper STT → ONNX 감정 추론 → Bluetooth 아두이노 제어 → SQLite 저장</strong>까지 End-to-End 파이프라인을 구현했습니다.</p>
+            <h4>성과</h4>
+            <p>음성과 텍스트를 결합한 <strong>Late Fusion(HuBERT + KLUE-RoBERTa)</strong> 으로 감정 분류 가중 정확도 <strong>0.8694</strong> 를 달성해 서강대 레퍼런스(0.8480)를 넘었습니다. 감정별로 심박·진동·온열 파라미터를 매핑해 실물 오브제로 시연했습니다.</p>
+          </div>
+          <div class="links-data">
+            <a class="link-btn" href="https://github.com/poom-hci/poom_web" target="_blank" rel="noopener">GitHub</a>
+            <a class="link-btn" href="https://poom-dashboard.vercel.app" target="_blank" rel="noopener">화면 데모</a>
+            <a class="link-btn" href="https://drive.google.com/file/d/159DLwyKR1EPnDJpcdGzNZg3Fx8o3SvZo/view" target="_blank" rel="noopener">발표자료</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 08 -->
+      <article class="card" data-cats="ai web" tabindex="0" role="button" aria-haspopup="dialog" data-title="SNOW 튜터 (SNOWTUTOR)">
+        <div class="card-top">
+          <span class="card-no">08</span>
+          <span class="badge">경진대회 · 2026.12</span>
+        </div>
+        <h3>SNOW 튜터 · SNOWTUTOR</h3>
+        <p class="card-sub">과제에 필요한 개념을 기초부터 하나씩 확인하게 만드는 과목 튜터 생성 서비스</p>
+        <div class="card-stats">
+          <div class="stat"><b>교수 7명</b><span>자문으로 설계</span></div>
+          <div class="stat"><b>18/18</b><span>최종 답 미제공</span></div>
+          <div class="stat"><b>5단계</b><span>튜터 설계 흐름</span></div>
+        </div>
+        <div class="tags"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">SNOWCHAT Studio</span><span class="tag">Vercel</span></div>
+        <div class="card-more">자세히 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6.5 18.5 12 13 17.5"/></svg></div>
+        <div class="detail" hidden>
+          <div class="kicker-data">2026.11 – 2026.12 · 팀 프로젝트</div>
+          <div class="sub">2026 SNOWCHAT AI 서비스 경진대회 · 1차 선정 20팀 → 2차 서면평가</div>
+          <div class="stats-data">
+            <div><b>18/18</b><span>답 요구에도 최종 답 미제공</span></div>
+            <div><b>90/90</b><span>단계·힌트 상태 표시</span></div>
+            <div><b>5개</b><span>교수자 설계 단계</span></div>
+          </div>
+          <div class="blocks">
+            <h4>문제</h4>
+            <p>과제를 통째로 AI에 넣으면 답만 나오고, 학생은 <strong>자기가 무엇을 모르는지</strong> 모른 채 제출합니다. 교수자는 AI 사용을 막기 어렵고, 개념을 단계 질문으로 만드는 일은 손이 많이 갑니다.</p>
+            <h4>역할 · 구현</h4>
+            <p>교수자가 과제와 강의자료를 넣으면 선수 개념·기초 질문·채점 기준을 자동 설계하는 <strong>5단계 웹 빌더</strong> 를 만들고, SNOWCHAT 스튜디오 챗봇에 붙일 지침을 생성하도록 했습니다. 배포 전에는 <strong>문제 시작·답 요구·흔한 오답·교수 사칭</strong> 4가지 상황을 API로 자동 점검합니다.</p>
+            <h4>성과</h4>
+            <p>같은 모델·설정에서 지침만 바꿔 비교해, 답을 요구해도 최종 답을 내지 않은 비율이 3/18 → <strong>18/18</strong>, 단계·힌트 상태 표시가 0/90 → <strong>90/90</strong> 로 개선됐습니다. 교수 7명 자문으로 요구를 정리했고, <strong>2026 SNOWCHAT AI 서비스 경진대회 1차 선정 20팀</strong>에 들어 2차 서면평가(본선 10팀 선정) 단계에 있습니다.</p>
+          </div>
+          <div class="links-data">
+            <a class="link-btn" href="https://github.com/simsasukgo/snowchat-snowtutor" target="_blank" rel="noopener">GitHub</a>
+            <a class="link-btn" href="https://snowchat-tutorlab.vercel.app" target="_blank" rel="noopener">데모 보기</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 09 -->
+      <article class="card" data-cats="ai web" tabindex="0" role="button" aria-haspopup="dialog" data-title="주사탐정">
+        <div class="card-top">
+          <span class="card-no">09</span>
+          <span class="badge">캡스톤 · 2026.12</span>
+        </div>
+        <h3>주사탐정</h3>
+        <p class="card-sub">GLP-1 비만 치료 주사 게시글의 주장을 공식 근거와 문장 단위로 대조하는 팩트체크 서비스</p>
+        <div class="card-stats">
+          <div class="stat"><b>3분류</b><span>NLI 판정</span></div>
+          <div class="stat"><b>top-3</b><span>근거 검색</span></div>
+          <div class="stat"><b>접근성</b><span>고대비·큰글자</span></div>
+        </div>
+        <div class="tags"><span class="tag">PyTorch</span><span class="tag">KLUE-RoBERTa</span><span class="tag">BM25</span><span class="tag">FastAPI</span></div>
+        <div class="card-more">자세히 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6.5 18.5 12 13 17.5"/></svg></div>
+        <div class="detail" hidden>
+          <div class="kicker-data">2026.11 – 2026.12 · 팀 5인 · 모델 · 웹</div>
+          <div class="sub">인공지능산업체특강 캡스톤디자인 3조</div>
+          <div class="stats-data">
+            <div><b>3분류</b><span>근거 있음 / 판단 불가 / 모순</span></div>
+            <div><b>BM25 0.8</b><span>+ 글자 TF-IDF 0.2 하이브리드</span></div>
+            <div><b>4가지</b><span>챗봇 자동 점검 상황</span></div>
+          </div>
+          <div class="blocks">
+            <h4>문제</h4>
+            <p>위고비·마운자로 같은 GLP-1 계열 주사에 관한 블로그 글이 공식 정보와 섞여 있어, 일반 사용자가 <strong>무엇을 믿어도 되는지</strong> 판단하기 어렵습니다.</p>
+            <h4>역할 · 구현</h4>
+            <p>모델·웹을 담당해 <strong>KLUE-RoBERTa NLI</strong> 를 도메인 데이터로 학습하고 글 단위 GroupKFold 교차검증으로 성능을 확인했습니다. 근거 검색은 <strong>BM25(0.8) + 글자 TF-IDF(0.2)</strong> 하이브리드로 top-3를 뽑고, 판정 임계값과 결합 규칙을 실험해 최종 <strong>Hybrid C</strong> 구조를 만들었습니다.</p>
+            <p>화면은 FastAPI 시연 웹으로 구현하고, 판정을 "믿어도 돼요 / 확인되지 않아요 / 믿으면 안 돼요"로 번역해 보여 주었습니다. 고대비·큰글자·소리 읽기 설정도 넣었습니다.</p>
+            <h4>성과</h4>
+            <p>NLI가 "근거 있음"이면서 수치·조건·부정이 포함된 주장만 LLM이 한 번 더 확인하고, <strong>Safety Controller</strong> 가 오류율·연속 실패를 감시해 자동 중지·유보하도록 설계했습니다. 문장 단위 근거 출처를 함께 보여 주어 검증 과정을 사용자가 따라갈 수 있게 했습니다.</p>
+          </div>
+          <div class="links-data">
+            <a class="link-btn" href="https://github.com/song-eunji/AI-INDUSTRY-SPECIAL-LECTURE-team3" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 10 -->
+      <article class="card" data-cats="web" tabindex="0" role="button" aria-haspopup="dialog" data-title="로그폴리오 (Logfolio)">
+        <div class="card-top">
+          <span class="card-no">10</span>
+          <span class="badge">개인 · 2026.11</span>
+        </div>
+        <h3>로그폴리오 · Logfolio</h3>
+        <p class="card-sub">매일 3줄 기록을 AI가 STAR 포트폴리오·이력서·자소서로 바꿔 주는 서비스</p>
+        <div class="card-stats">
+          <div class="stat"><b>3줄</b><span>기록 → STAR 구조</span></div>
+          <div class="stat"><b>GPT-4o-mini</b><span>AI 재구성</span></div>
+          <div class="stat"><b>배포 중</b><span>Vercel</span></div>
+        </div>
+        <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Supabase</span><span class="tag">Vercel</span></div>
+        <div class="card-more">자세히 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6.5 18.5 12 13 17.5"/></svg></div>
+        <div class="detail" hidden>
+          <div class="kicker-data">2026.09 – 2026.11 · 개인 프로젝트</div>
+          <div class="sub">빅데이터캠프 해커톤에서 출발해 Next.js·TypeScript로 재구축 · Vercel 배포</div>
+          <div class="stats-data">
+            <div><b>3줄</b><span>매일 기록</span></div>
+            <div><b>STAR</b><span>포트폴리오·이력서·자소서</span></div>
+            <div><b>로그인 없이</b><span>체험 가능</span></div>
+          </div>
+          <div class="blocks">
+            <h4>문제</h4>
+            <p>바쁘게 활동하면서 기록은 흩어지고, 정작 지원할 때는 <strong>기억에 의존</strong>해 경험을 쓰게 됩니다.</p>
+            <h4>역할 · 구현</h4>
+            <p>기획과 풀스택 개발을 혼자 맡아 기록·캘린더·AI 포트폴리오 생성·모아보기를 모두 구현했습니다. <strong>GPT-4o-mini</strong> 가 기록에 있는 내용만 사용해 STAR 구조 포트폴리오, 이력서 불릿, 자소서 답변을 만들고, 채용공고 맞춤 정리와 편집·공유까지 붙였습니다. GitHub 커밋을 불러오는 연동도 넣었습니다.</p>
+            <h4>성과</h4>
+            <p>기록이 쌓일수록 결과물이 좋아지는 구조로 완성해 <strong>logfolio-liart.vercel.app</strong> 에 배포했고, 로그인 없이 체험할 수 있는 샘플 계정도 제공합니다. 결과물은 편집·공유 가능한 형태로 내려받을 수 있습니다.</p>
+          </div>
+          <div class="links-data">
+            <a class="link-btn" href="https://github.com/song-eunji/logfolio" target="_blank" rel="noopener">GitHub</a>
+            <a class="link-btn" href="https://logfolio-liart.vercel.app" target="_blank" rel="noopener">서비스 열기</a>
+            <a class="link-btn" href="https://drive.google.com/file/d/1_pMaW3P4honmLK1bB4xued3ykokXWzKu/view" target="_blank" rel="noopener">발표자료</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 11 -->
+      <article class="card" data-cats="ai" tabindex="0" role="button" aria-haspopup="dialog" data-title="VoiceGuard">
+        <div class="card-top">
+          <span class="card-no">11</span>
+          <span class="badge">공모전 · 2026</span>
+        </div>
+        <h3>VoiceGuard</h3>
+        <p class="card-sub">탐지에서 개입으로 — 통화 중 실시간 대응까지 설계한 능동형 보이스피싱 대응 시스템</p>
+        <div class="card-stats">
+          <div class="stat"><b>F1 93.8%</b><span>통화 탐지 (Recall 95.4%)</span></div>
+          <div class="stat"><b>F1 99.3%</b><span>통화 단위 집계</span></div>
+          <div class="stat"><b>100%</b><span>딥보이스 탐지</span></div>
+        </div>
+        <div class="tags"><span class="tag">KLUE-BERT</span><span class="tag">XLSR-53</span><span class="tag">NLP</span><span class="tag">Deepfake Detection</span></div>
+        <div class="card-more">자세히 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6.5 18.5 12 13 17.5"/></svg></div>
+        <div class="detail" hidden>
+          <div class="kicker-data">2026.02 – 2026.09 · 팀 프로젝트</div>
+          <div class="sub">대국민 보이스피싱 대응 아이디어 공모전</div>
+          <div class="stats-data">
+            <div><b>93.8%</b><span>통화 탐지 F1 (KorCCVi, n=3,925)</span></div>
+            <div><b>99.3%</b><span>통화 단위 집계 F1 (142건)</span></div>
+            <div><b>98.4%</b><span>정보 추출 Precision</span></div>
+          </div>
+          <div class="blocks">
+            <h4>문제</h4>
+            <p>기존 대응은 통화가 끝난 뒤 <strong>'탐지'</strong> 하는 데 그칩니다. 피해를 막으려면 통화 중에 개입해야 합니다.</p>
+            <h4>역할 · 구현</h4>
+            <p><strong>KLUE-BERT 통화 탐지, XLSR-53 기반 딥보이스 탐지, 정보 추출, 대화형 에이전트</strong> 4개 모듈로 시스템 구조를 설계하고 제안서를 작성했습니다.</p>
+            <h4>성과</h4>
+            <p>통화 탐지 F1 <strong>93.8%</strong>·Recall 95.4%(KorCCVi, n=3,925), 통화 단위 집계 F1 <strong>99.3%</strong>(142건), 딥보이스 탐지 정확도 100%(24건), 정보 추출 Precision 98.4%까지 전 모듈을 검증했습니다.</p>
+          </div>
+          <div class="links-data"><span class="link-btn disabled">저장소 비공개</span></div>
+        </div>
+      </article>
+
+      <!-- 12 -->
+      <article class="card" data-cats="ai" tabindex="0" role="button" aria-haspopup="dialog" data-title="서울 '쉬었음' 청년 고립 탐지">
+        <div class="card-top">
+          <span class="card-no">12</span>
+          <span class="badge">개인 · 2026.06</span>
+        </div>
+        <h3>서울 '쉬었음' 청년 고립 탐지</h3>
+        <p class="card-sub">설문 없이 소비·이동 데이터로 서울 청년 고립 위험 지역을 찾는 공간 분석</p>
+        <div class="card-stats">
+          <div class="stat"><b>418개</b><span>행정동 전수 분석</span></div>
+          <div class="stat"><b>47개</b><span>핫스팟 행정동</span></div>
+          <div class="stat"><b>r=0.651</b><span>1인세대 교차검증</span></div>
+        </div>
+        <div class="tags"><span class="tag">K-Means</span><span class="tag">Isolation Forest</span><span class="tag">Moran's I</span><span class="tag">Python</span></div>
+        <div class="card-more">자세히 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6.5 18.5 12 13 17.5"/></svg></div>
+        <div class="detail" hidden>
+          <div class="kicker-data">2026.06 · 개인 프로젝트</div>
+          <div class="sub">데이터분석및활용 수업 프로젝트 · 발표자료 15쪽</div>
+          <div class="stats-data">
+            <div><b>418개</b><span>행정동 (523만 행 생활인구)</span></div>
+            <div><b>0.388</b><span>Moran's I (p&lt;0.001)</span></div>
+            <div><b>64개</b><span>고립 의심 군집</span></div>
+          </div>
+          <div class="blocks">
+            <h4>문제</h4>
+            <p>구직도 취업도 하지 않는 '쉬었음' 청년은 실업률·고용률에 잡히지 않습니다. 설문은 응답자만 포착하고, 시·구 단위 통계로는 <strong>어느 동네를 지원할지</strong> 알 수 없습니다.</p>
+            <h4>역할 · 구현</h4>
+            <p>"낮에는 집에 머물고, 끼니 위주로만 소비한다"는 두 신호의 비대칭을 <strong>CMA 지수</strong>(소비지수 ÷ 이동지수)로 직접 설계했습니다. 서울 열린데이터광장 생활인구 17개월치와 BC카드 상권 소비, KOSIS 비경제활동 통계를 결합하고, 인코딩이 섞인 CSV를 자동 판별해 2.5GB를 110MB Parquet로 줄였습니다.</p>
+            <p>K-Means(k=5)·Isolation Forest·Moran's I/LISA·로지스틱 회귀로 검증하고, 행정동 1인세대 비율로 외부 교차검증했습니다.</p>
+            <h4>성과</h4>
+            <p>고립 의심 <strong>64개 동</strong>을 분리했고, Moran's I <strong>0.388</strong>(p&lt;0.001)로 위험 지역이 <strong>핫스팟 47개 동</strong>(관악·성북·성동·광진·마포)에 뭉쳐 있음을 확인했습니다. 행정동 1인세대 비율과 <strong>r=0.651</strong>(n=415)로 지수를 검증했고, 갭지수(고립 의심 동 ÷ 청년지원시설)로 <strong>관악구를 1순위 투자 지역</strong>으로 제안했습니다.</p>
+          </div>
+          <div class="links-data">
+            <a class="link-btn" href="https://github.com/song-eunji/seoul-youth-isolation-cma" target="_blank" rel="noopener">GitHub</a>
+            <a class="link-btn" href="https://github.com/song-eunji/seoul-youth-isolation-cma/blob/main/docs/presentation.pdf" target="_blank" rel="noopener">발표자료 PDF</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 13 -->
+      <article class="card" data-cats="web" tabindex="0" role="button" aria-haspopup="dialog" data-title="Trend Board">
+        <div class="card-top">
+          <span class="card-no">13</span>
+          <span class="badge">개인 · 2026.12</span>
+        </div>
+        <h3>Trend Board</h3>
+        <p class="card-sub">기술 트렌드 링크를 저장하고 태그로 걸러 마크다운으로 내보내는 Next.js 웹앱</p>
+        <div class="card-stats">
+          <div class="stat"><b>1회</b><span>docker compose 실행</span></div>
+          <div class="stat"><b>5종</b><span>REST API</span></div>
+          <div class="stat"><b>3단계</b><span>multi-stage 빌드</span></div>
+        </div>
+        <div class="tags"><span class="tag">Next.js</span><span class="tag">MongoDB 7</span><span class="tag">Docker</span><span class="tag">Tailwind</span></div>
+        <div class="card-more">자세히 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6.5 18.5 12 13 17.5"/></svg></div>
+        <div class="detail" hidden>
+          <div class="kicker-data">2026.12 · 개인 프로젝트</div>
+          <div class="sub">Next.js·MongoDB·Docker를 직접 써 보며 익히는 실습 프로젝트</div>
+          <div class="stats-data">
+            <div><b>1회</b><span>docker compose up</span></div>
+            <div><b>5종</b><span>REST API</span></div>
+            <div><b>3단계</b><span>Dockerfile 빌드</span></div>
+          </div>
+          <div class="blocks">
+            <h4>문제</h4>
+            <p>새로 배운 스택은 <strong>직접 만들어 배포까지</strong> 해 봐야 남습니다. Next.js(App Router)·MongoDB·Docker를 한 번에 엮어 볼 작은 서비스가 필요했습니다.</p>
+            <h4>역할 · 구현</h4>
+            <p>App Router 기반 화면과 Route Handlers REST API(목록·추가·수정·삭제·내보내기)를 만들고, MongoDB 7과 연결했습니다. <strong>Dockerfile을 3단계로 나눠</strong> 최종 이미지에는 빌드 결과물만 담았고, 빌드 시점이 아니라 요청 시점에 DB에 연결하도록 코드를 감쌌습니다.</p>
+            <h4>성과</h4>
+            <p><strong>docker compose up --build -d</strong> 한 번으로 앱과 DB가 함께 뜨고, 태그 필터가 걸린 상태면 해당 태그만 마크다운으로 내려받힙니다. 컨테이너끼리는 localhost가 아니라 서비스 이름(mongo)으로 접속해야 한다는 점을 직접 확인하며 Docker를 익혔습니다.</p>
+          </div>
+          <div class="links-data">
+            <a class="link-btn" href="https://github.com/song-eunji/trend-board" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty" id="emptyState">해당하는 프로젝트가 없습니다.</p>
+  </section>
+
+  <!-- ================= AWARDS / CREDENTIALS ================= -->
+  <section class="section wrap" id="awards">
+    <div class="section-head">
+      <div class="section-title">
+        <h2>Awards &amp; Certifications</h2>
+      </div>
+    </div>
+
+    <div class="split">
+      <div class="panel">
+        <div class="panel-head">
+          <h3>수상 · 선정</h3>
+          <span>5 awards · 2 selections</span>
+        </div>
+        <div class="award-list">
+          <div class="award">
+            <div class="award-date">2026.12.16</div>
+            <div class="award-body">
+              <b><em>우수상</em>2026 산학협력프로젝트 성과발표회</b>
+              <p>㈜아웃스탠더스 「R&amp;D 연구실적 기반 랭킹 AI Agent」 · 팀 단위 시상 · 숙명여대 SW중심대학사업단</p>
+            </div>
+          </div>
+          <div class="award">
+            <div class="award-date">2026.11</div>
+            <div class="award-body">
+              <b><em>우수상</em>2026년 창원시 AI·데이터 활용 공모전</b>
+              <p>창원시장상 · 「적산온도 모델을 활용한 진해 벚꽃 개화·만발일 예측」 · 개인 참여</p>
+            </div>
+          </div>
+          <div class="award">
+            <div class="award-date">2026.08</div>
+            <div class="award-body">
+              <b><em>대상</em>2026 빅데이터 융합 썸머스쿨</b>
+              <p>첨단분야 빅데이터 컨소시엄 · 숙명여대 빅데이터융합사업단 · 「전기차 충전 인프라 갭 분석 및 예측」 · Team EVen</p>
+            </div>
+          </div>
+          <div class="award">
+            <div class="award-date">2026.02</div>
+            <div class="award-body">
+              <b><em>MVP READY상</em>2026 Big Data Promptthon</b>
+              <p>숙명여대 빅데이터 혁신융합사업단 × ㈜원티드랩 · 「AI 야구해설위원」 · 총 1등팀</p>
+            </div>
+          </div>
+          <div class="award">
+            <div class="award-date">2025.11</div>
+            <div class="award-body">
+              <b><em>우수상</em>제4회 2025학년도 SM-Data 활용 데이터 분석 공모전</b>
+              <p>숙명여자대학교 교내 · 「비교과 프로그램 개별 추천 대시보드」 · TEAM 송송</p>
+            </div>
+          </div>
+          <div class="award">
+            <div class="award-date">2026.12</div>
+            <div class="award-body">
+              <b>2026 SNOWCHAT AI 서비스 경진대회 1차 선정</b>
+              <p>20팀 선정 → 2차 서면평가(본선 10팀) · 「SNOW 튜터」</p>
+            </div>
+          </div>
+          <div class="award">
+            <div class="award-date">2026.11</div>
+            <div class="award-body">
+              <b>2026 SWAITHON 본선 진출</b>
+              <p>숙명여대 SW중심대학사업 해커톤 · 「SOOKMATE」 · 팀장</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h3>자격 · 어학 · 교육 수료</h3>
+          <span>7 items</span>
+        </div>
+        <div class="cred-list">
+          <div class="cred">
+            <span class="cred-date">2026.11.20</span>
+            <div class="cred-body">
+              <b>ADsP · 데이터분석준전문가</b>
+              <span>한국데이터산업진흥원 · 자격번호 ADsP-051003704</span>
+            </div>
+          </div>
+          <div class="cred">
+            <span class="cred-date">2026.07 – 09</span>
+            <div class="cred-body">
+              <b>LG Aimers 9기</b>
+              <span>Phase 1·2 · 11주</span>
+            </div>
+          </div>
+          <div class="cred">
+            <span class="cred-date">2026.08</span>
+            <div class="cred-body">
+              <b>Snowflake Data Expert 과정</b>
+              <span>스노우플레이크 데이터 전문가 교육</span>
+            </div>
+          </div>
+          <div class="cred">
+            <span class="cred-date">2026.07</span>
+            <div class="cred-body">
+              <b>AI 바이브코딩 실전 캠프</b>
+              <span>한동대 빅데이터혁신융합대학사업단 · 25시간</span>
+            </div>
+          </div>
+          <div class="cred">
+            <span class="cred-date">2026.07</span>
+            <div class="cred-body">
+              <b>CO-WEEK Academy</b>
+              <span>수료</span>
+            </div>
+          </div>
+          <div class="cred">
+            <span class="cred-date">2025.08</span>
+            <div class="cred-body">
+              <b>Flutter 교육과정 II</b>
+              <span>숙명여대 SW중심대학사업단</span>
+            </div>
+          </div>
+          <div class="cred">
+            <span class="cred-date">2025.09 – 11</span>
+            <div class="cred-body">
+              <b>Tableau 데이터 시각화 과정</b>
+              <span>숙명여대 교육혁신원 · 기초교육 3시간</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STACK ================= -->
+  <section class="section wrap" id="stack">
+    <div class="section-head">
+      <div class="section-title">
+        <h2>Tech Stack</h2>
+      </div>
+    </div>
+    <div class="stack-grid">
+      <div class="stack-col">
+        <h3>Language</h3>
+        <div class="stack-items">
+          <span class="skill">Python</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">TypeScript</span>
+          <span class="skill">SQL</span>
+        </div>
+      </div>
+      <div class="stack-col">
+        <h3>AI / Data</h3>
+        <div class="stack-items">
+          <span class="skill">PyTorch</span>
+          <span class="skill">scikit-learn</span>
+          <span class="skill">Pandas · NumPy</span>
+          <span class="skill">XGBoost · LightGBM</span>
+          <span class="skill">Hugging Face · LLM API</span>
+        </div>
+      </div>
+      <div class="stack-col">
+        <h3>Web / Service</h3>
+        <div class="stack-items">
+          <span class="skill">Next.js</span>
+          <span class="skill">React</span>
+          <span class="skill">FastAPI</span>
+          <span class="skill">Flask</span>
+          <span class="skill">Streamlit</span>
+        </div>
+      </div>
+      <div class="stack-col">
+        <h3>Infra / Tools</h3>
+        <div class="stack-items">
+          <span class="skill">Docker</span>
+          <span class="skill">Supabase</span>
+          <span class="skill">MongoDB</span>
+          <span class="skill">Git · GitHub</span>
+          <span class="skill">Vercel</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="section wrap" id="contact">
+    <div class="section-head">
+      <div class="section-title">
+        <h2>Contact</h2>
+      </div>
+    </div>
+    <div class="contact">
+      <div class="contact-actions">
+        <a class="btn btn-primary" href="mailto:thd@sookmyung.ac.kr?subject=%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%20%EB%AC%B8%EC%9D%98">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg>
+          thd@sookmyung.ac.kr
+        </a>
+        <a class="btn btn-ghost" href="https://github.com/song-eunji" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.8a10.2 10.2 0 0 0-3.2 19.9c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-4.9 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.8-2.4 4.6-4.6 4.9.4.3.7 1 .7 2v3c0 .3.2.6.7.5A10.2 10.2 0 0 0 12 1.8Z"/></svg>
+          github.com/song-eunji
+        </a>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <span>© 2026 송은지 · Sookmyung Women's University, Artificial Intelligence Engineering</span>
+      <span class="mono">Last updated 2026.12.16</span>
+    </footer>
+  </section>
+
+</main>
+
+<!-- ================= MODAL ================= -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-shell" role="document">
+    <div class="modal-head">
+      <button class="modal-close" type="button" aria-label="닫기" data-close>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <div class="modal-kicker" id="modalKicker"></div>
+      <h3 id="modalTitle"></h3>
+      <p class="modal-sub" id="modalSub"></p>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+    <div class="modal-links" id="modalLinks"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- theme ---------- */
+  var root = document.documentElement;
+  var toggle = document.getElementById('themeToggle');
+  var stored = null;
+  try { stored = localStorage.getItem('ej-theme'); } catch(e) {}
+  if (stored === 'dark' || stored === 'light') {
+    root.setAttribute('data-theme', stored);
+  }
+  function syncToggle(){
+    var dark = root.getAttribute('data-theme') === 'dark';
+    toggle.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    toggle.setAttribute('aria-label', dark ? '라이트 모드로 전환' : '다크 모드로 전환');
+  }
+  syncToggle();
+  toggle.addEventListener('click', function(){
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('ej-theme', next); } catch(e) {}
+    syncToggle();
+  });
+
+  /* ---------- filters ---------- */
+  var filters = Array.prototype.slice.call(document.querySelectorAll('.filter'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#projectGrid .card'));
+  var emptyState = document.getElementById('emptyState');
+
+  function applyFilter(key){
+    var shown = 0;
+    cards.forEach(function(card){
+      var cats = (card.getAttribute('data-cats') || '').split(/\s+/);
+      var show = key === 'all' || cats.indexOf(key) !== -1;
+      card.classList.toggle('is-hidden', !show);
+      if (show) shown++;
+    });
+    emptyState.style.display = shown ? 'none' : 'block';
+    filters.forEach(function(btn){
+      btn.setAttribute('aria-pressed', btn.getAttribute('data-filter') === key ? 'true' : 'false');
+    });
+  }
+  filters.forEach(function(btn){
+    btn.addEventListener('click', function(){ applyFilter(btn.getAttribute('data-filter')); });
+  });
+
+  /* ---------- modal ---------- */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalKicker = document.getElementById('modalKicker');
+  var modalSub = document.getElementById('modalSub');
+  var modalBody = document.getElementById('modalBody');
+  var modalLinks = document.getElementById('modalLinks');
+  var lastFocused = null;
+
+  function openModal(card){
+    var detail = card.querySelector('.detail');
+    if (!detail) return;
+    lastFocused = card;
+
+    var kicker = detail.querySelector('.kicker-data');
+    var sub = detail.querySelector('.sub');
+    modalKicker.textContent = kicker ? kicker.textContent : '';
+    modalTitle.textContent = card.getAttribute('data-title') || '';
+    modalSub.textContent = sub ? sub.textContent : '';
+    modalSub.style.display = sub ? '' : 'none';
+
+    var stats = detail.querySelector('.stats-data');
+    var html = '';
+    if (stats) {
+      html += '<div class="modal-stat-row">';
+      Array.prototype.forEach.call(stats.children, function(item){
+        var b = item.querySelector('b'), s = item.querySelector('span');
+        html += '<div class="modal-stat"><b>' + (b ? b.textContent : '') + '</b><span>' + (s ? s.textContent : '') + '</span></div>';
+      });
+      html += '</div>';
+    }
+    var blocks = detail.querySelector('.blocks');
+    if (blocks) {
+      var open = false;
+      Array.prototype.forEach.call(blocks.children, function(node){
+        if (node.tagName === 'H4') {
+          if (open) html += '</div>';
+          html += '<div class="detail-block"><h4>' + node.textContent + '</h4>';
+          open = true;
+        } else if (node.tagName === 'P') {
+          if (!open) { html += '<div class="detail-block">'; open = true; }
+          html += '<p>' + node.innerHTML + '</p>';
+        }
+      });
+      if (open) html += '</div>';
+    }
+    modalBody.innerHTML = html;
+
+    var linksSrc = detail.querySelector('.links-data');
+    modalLinks.innerHTML = linksSrc ? linksSrc.innerHTML : '';
+
+    modal.hidden = false;
+    document.body.classList.add('modal-open');
+    var closeBtn = modal.querySelector('.modal-close');
+    if (closeBtn) closeBtn.focus();
+  }
+
+  function closeModal(){
+    modal.hidden = true;
+    document.body.classList.remove('modal-open');
+    if (lastFocused) lastFocused.focus();
+  }
+
+  cards.forEach(function(card){
+    card.addEventListener('click', function(e){
+      if (e.target.closest('a')) return;
+      openModal(card);
+    });
+    card.addEventListener('keydown', function(e){
+      if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar') {
+        e.preventDefault();
+        openModal(card);
+      }
+    });
+  });
+
+  modal.addEventListener('click', function(e){
+    if (e.target.closest('[data-close]')) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && !modal.hidden) closeModal();
+    if (e.key === 'Tab' && !modal.hidden) {
+      var focusables = modal.querySelectorAll('button, a[href]');
+      if (!focusables.length) return;
+      var first = focusables[0], last = focusables[focusables.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+})();
+</script>
+</body>
+</html>
